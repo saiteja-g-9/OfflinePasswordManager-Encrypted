@@ -1,0 +1,9 @@
+# Sensitive files
+master.hash
+credentials.enc
+
+# OS / editor junk
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
